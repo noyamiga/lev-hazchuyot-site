@@ -4,5 +4,3 @@
 - `build_site.py` – בונה את דפי ה-HTML לתוך `site/`. עורכים כאן תוכן ומריצים `python3 build_site.py`.
 - `site/assets/` – עיצוב (style.css), סקריפטים (site.js), לוגואים ותמונות.
 
-## להחלפה כשיגיעו הפרטים (ב-build_site.py)
-- `EMAIL` – מייל
